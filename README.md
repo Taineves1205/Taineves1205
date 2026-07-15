@@ -17,5 +17,11 @@ Estou explorando o poder da Inteligência Artificial integrada ao React para des
 - ⚛️ React
 - 💻 JavaScript
 - 🎨 HTML & CSS
-- java
-- php
+- Java
+- PHP
+
+- ✨ Frase
+*"Cada linha de código é um passo a mais em direção ao futuro."* 🚀
+
+
+⭐ Obrigada por visitar meu perfil!
